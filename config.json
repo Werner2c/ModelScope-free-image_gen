@@ -1,0 +1,5 @@
+{
+  "token": "在此填写你的 ModelScope Token（或改用环境变量 MODELSCOPE_TOKEN）",
+  "model": "krea/Krea-2-Turbo",
+  "size": "1152x1536"
+}
